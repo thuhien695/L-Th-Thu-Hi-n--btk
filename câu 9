@@ -1,0 +1,17 @@
+<?php
+function hinhChuNhatRong($dai, $rong) {
+    for ($i = 1; $i <= $dai; $i++) {
+        for ($j = 1; $j <= $rong; $j++) {
+            if ($i == 1 || $i == $dai || $j == 1 || $j == $rong) {
+                echo "* ";
+            } else {
+                echo "  ";
+            }
+        }
+        echo "<br>";
+    }
+}
+
+// Test: 5 dòng, 7 cột
+hinhChuNhatRong(5, 7);
+?>

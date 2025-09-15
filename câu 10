@@ -1,0 +1,11 @@
+<?php
+function tinhTBC($arr) {
+    if (count($arr) == 0) return 0;
+    $tong = array_sum($arr);
+    return $tong / count($arr);
+}
+
+// Test
+$mang = [2, 4, 6, 8, 10];
+echo "Trung bình cộng = " . tinhTBC($mang); // KQ: 6
+?>
